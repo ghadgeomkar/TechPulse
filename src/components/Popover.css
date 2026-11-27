@@ -1,0 +1,22 @@
+.popover {
+  position: fixed;
+  z-index: 40;
+  min-width: 220px;
+  max-width: calc(100vw - 16px);
+  /* Fixed elements don't scroll with the page, so a tall menu on a short screen scrolls inside itself. */
+  max-height: calc(100vh - var(--header-height) - 16px);
+  overflow-y: auto;
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-popover);
+  animation: popover-in var(--duration-fast) ease-out;
+}
+
+@keyframes popover-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}

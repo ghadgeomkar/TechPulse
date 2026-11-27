@@ -1,0 +1,70 @@
+.auth-menu {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.auth-menu__badge {
+  display: none;
+  padding: 2px var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}
+
+.auth-menu__signup {
+  display: none;
+}
+
+.auth-menu__placeholder {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+}
+
+.auth-menu__trigger {
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar--letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-accent);
+  color: var(--color-accent-contrast);
+  font-weight: 700;
+}
+
+.auth-menu__panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.auth-menu__name {
+  font-weight: 600;
+}
+
+.auth-menu__email {
+  margin-top: calc(var(--space-2) * -1);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+@media (min-width: 640px) {
+  .auth-menu__badge,
+  .auth-menu__signup {
+    display: inline-flex;
+  }
+}

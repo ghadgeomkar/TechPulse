@@ -1,0 +1,67 @@
+.user-card {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.user-card__name {
+  font-size: var(--font-size-xl);
+}
+
+.user-card__stats {
+  display: flex;
+  gap: var(--space-5);
+  margin-top: var(--space-2);
+}
+
+.user-card__stats dt {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+  text-transform: uppercase;
+}
+
+.user-card__stats dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.user-card__about {
+  margin-top: var(--space-3);
+  font-size: var(--font-size-sm);
+}
+
+.submissions {
+  margin-top: var(--space-5);
+}
+
+.submissions__title {
+  margin-bottom: var(--space-3);
+  font-size: var(--font-size-lg);
+}
+
+.submission-list {
+  list-style: none;
+}
+
+.submission-comment {
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 100px;
+}
+
+.submission-comment__meta {
+  margin-bottom: var(--space-1);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}
+
+.submission-comment__text {
+  font-size: var(--font-size-sm);
+}
+
+.submissions__more {
+  display: flex;
+  margin: var(--space-4) auto;
+}

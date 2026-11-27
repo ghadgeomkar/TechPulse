@@ -1,0 +1,110 @@
+.search-page__input {
+  width: 100%;
+  font-size: var(--font-size-lg);
+}
+
+.search-filters {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-2) var(--space-3);
+  margin: var(--space-3) 0 var(--space-4);
+}
+
+.search-filters__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.search-page__status {
+  margin-bottom: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.search-page__error {
+  padding: var(--space-3);
+  color: var(--color-danger);
+  text-align: center;
+}
+
+.search-results {
+  list-style: none;
+  transition: opacity var(--duration-fast);
+}
+
+.search-results[data-stale] {
+  opacity: 0.55;
+}
+
+.search-result {
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.search-result--story {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.search-result--story > .favicon {
+  margin-top: 4px;
+}
+
+.search-result__title {
+  font-size: var(--font-size-md);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.search-result__title a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.search-result__title a:hover {
+  text-decoration: underline;
+}
+
+.search-result__domain {
+  margin-left: var(--space-1);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+  font-weight: 400;
+}
+
+.search-result__meta {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}
+
+.search-result__meta a {
+  color: inherit;
+}
+
+.search-result__snippet {
+  display: -webkit-box;
+  margin: var(--space-1) 0;
+  overflow: hidden;
+  font-size: var(--font-size-sm);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+}
+
+.search-result__link {
+  font-size: var(--font-size-xs);
+}
+
+/* Algolia marks matches with <em>. */
+.search-result em {
+  font-style: normal;
+  background: var(--color-highlight);
+}
+
+@media (min-width: 640px) {
+  .search-filters {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

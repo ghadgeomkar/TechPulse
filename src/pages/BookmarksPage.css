@@ -1,0 +1,90 @@
+.guest-nudge {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--color-warning-bg);
+  font-size: var(--font-size-sm);
+}
+
+.bookmark-list {
+  list-style: none;
+}
+
+.bookmark-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.bookmark-item__title {
+  font-size: var(--font-size-md);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.bookmark-item__title a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.bookmark-item__domain {
+  margin-left: var(--space-1);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+  font-weight: 400;
+}
+
+.bookmark-item__meta {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}
+
+.bookmark-item__note {
+  margin-top: var(--space-1);
+  padding-left: var(--space-2);
+  border-left: 3px solid var(--color-accent);
+  font-size: var(--font-size-sm);
+  white-space: pre-wrap;
+}
+
+.bookmark-item__actions {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.bookmark-note__story {
+  margin-bottom: var(--space-3);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.bookmark-note__count {
+  align-self: flex-end;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}
+
+.bookmark-note__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+
+@media (min-width: 640px) {
+  .bookmark-item {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  .bookmark-item__actions {
+    flex: none;
+  }
+}

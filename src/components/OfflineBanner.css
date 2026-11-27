@@ -1,0 +1,21 @@
+.offline-banner {
+  position: fixed;
+  top: var(--header-height);
+  left: 50%;
+  z-index: 30;
+  max-width: calc(100vw - 24px);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-text);
+  color: var(--color-bg);
+  font-size: var(--font-size-sm);
+  opacity: 0;
+  transform: translate(-50%, -8px);
+  transition: opacity 200ms, transform 200ms;
+  pointer-events: none;
+}
+
+.offline-banner[data-visible='true'] {
+  opacity: 1;
+  transform: translate(-50%, 8px);
+}

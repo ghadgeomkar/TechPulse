@@ -1,0 +1,65 @@
+.comment-thread {
+  --indent: 12px;
+  list-style: none;
+}
+
+.comment-thread__item {
+  /* The browser skips layout and paint for offscreen comments; the intrinsic size keeps the scrollbar stable. */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 120px;
+}
+
+.comment {
+  margin-left: calc(min(var(--depth), 8) * var(--indent));
+  padding: var(--space-3) 0 var(--space-3) var(--space-3);
+  border-left: 2px solid var(--color-border);
+}
+
+.comment__header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}
+
+.comment__author {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.comment__text {
+  margin-top: var(--space-1);
+  font-size: var(--font-size-sm);
+}
+
+.comment__toggle {
+  margin-top: var(--space-2);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-link);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+}
+
+.comment__toggle:hover {
+  text-decoration: underline;
+}
+
+.comment-thread__more {
+  margin-left: calc(min(var(--depth), 8) * var(--indent));
+  padding: var(--space-2) 0 var(--space-2) var(--space-3);
+  border-left: 2px solid var(--color-border);
+}
+
+.comment-thread__empty {
+  padding: var(--space-4) 0;
+  color: var(--color-text-muted);
+}
+
+@media (min-width: 640px) {
+  .comment-thread {
+    --indent: 20px;
+  }
+}

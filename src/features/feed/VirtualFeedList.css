@@ -1,0 +1,25 @@
+.feed-list {
+  position: relative;
+  width: 100%;
+  list-style: none;
+  transition: opacity var(--duration-fast);
+}
+
+/* Previous feed stays visible (dimmed) while the next one loads. */
+.feed-list[data-stale] {
+  opacity: 0.55;
+}
+
+.feed-list__item {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.feed-list__end {
+  padding: var(--space-5);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  text-align: center;
+}

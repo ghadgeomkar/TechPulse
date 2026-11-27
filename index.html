@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="TechPulse: a fast way to follow tech news, developer projects and programming discussions, with threaded comments, search and bookmarks." />
+    <link rel="preconnect" href="https://hacker-news.firebaseio.com" crossorigin />
+    <title>TechPulse</title>
+    <script>
+      // Apply the saved theme before first paint to avoid a light/dark flash.
+      try {
+        var ui = JSON.parse(localStorage.getItem('hnr:ui') || '{}');
+        if (ui.theme === 'light' || ui.theme === 'dark') document.documentElement.dataset.theme = ui.theme;
+        if (ui.density === 'compact') document.documentElement.dataset.density = 'compact';
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

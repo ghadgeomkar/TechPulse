@@ -1,0 +1,109 @@
+:root {
+  --color-bg: #f6f6ef;
+  --color-surface: #ffffff;
+  --color-surface-muted: #efefe6;
+  --color-text: #1c1c1a;
+  --color-text-muted: #66665f;
+  --color-border: #e0e0d6;
+  --color-accent: #ff6600;
+  --color-accent-strong: #d45500;
+  --color-accent-contrast: #ffffff;
+  --color-link: #1a5fb4;
+  --color-visited: #7a6a8a;
+  --color-danger: #c62828;
+  --color-success: #2e7d32;
+  --color-warning-bg: #fff4e0;
+  --color-focus: #1a73e8;
+  --color-highlight: #fff1a8;
+  --color-skeleton: #e6e6dc;
+  --color-chart-1: #e85d04;
+  --color-grid: #e0e0d6;
+  --shadow-popover: 0 8px 24px rgb(0 0 0 / 0.14);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.5rem;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  /* Two rows on phones (search wraps below), one row from 640px. Sticky feed tabs sit right under it. */
+  --header-height: 98px;
+  --content-width: 880px;
+
+  /* Rows keep a fixed min-height so skeletons and real rows match (no layout shift). */
+  --story-row-height: 76px;
+  --story-row-padding: var(--space-3);
+  --favicon-size: 16px;
+  --duration-fast: 150ms;
+}
+
+[data-density='compact'] {
+  --story-row-height: 56px;
+  --story-row-padding: var(--space-2);
+}
+
+[data-theme='dark'] {
+  --color-bg: #121212;
+  --color-surface: #1c1c1e;
+  --color-surface-muted: #26262a;
+  --color-text: #e8e8e3;
+  --color-text-muted: #a0a09a;
+  --color-border: #333338;
+  --color-accent: #ff7a1a;
+  --color-accent-strong: #ff9447;
+  --color-accent-contrast: #121212;
+  --color-link: #8ab4f8;
+  --color-visited: #b9a6cc;
+  --color-danger: #ef5350;
+  --color-success: #66bb6a;
+  --color-warning-bg: #3a2c12;
+  --color-focus: #8ab4f8;
+  --color-highlight: #5c4b00;
+  --color-skeleton: #2a2a2e;
+  --color-chart-1: #e0661f;
+  --color-grid: #333338;
+  --shadow-popover: 0 8px 24px rgb(0 0 0 / 0.5);
+}
+
+/* "System" theme: follow the OS unless the user explicitly picked light. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --color-bg: #121212;
+    --color-surface: #1c1c1e;
+    --color-surface-muted: #26262a;
+    --color-text: #e8e8e3;
+    --color-text-muted: #a0a09a;
+    --color-border: #333338;
+    --color-accent: #ff7a1a;
+    --color-accent-strong: #ff9447;
+    --color-accent-contrast: #121212;
+    --color-link: #8ab4f8;
+    --color-visited: #b9a6cc;
+    --color-danger: #ef5350;
+    --color-success: #66bb6a;
+    --color-warning-bg: #3a2c12;
+    --color-focus: #8ab4f8;
+    --color-highlight: #5c4b00;
+    --color-skeleton: #2a2a2e;
+    --color-chart-1: #e0661f;
+    --color-grid: #333338;
+    --shadow-popover: 0 8px 24px rgb(0 0 0 / 0.5);
+  }
+}
+
+@media (min-width: 640px) {
+  :root {
+    --header-height: 56px;
+  }
+}
